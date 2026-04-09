@@ -1,0 +1,24 @@
+{
+  "hide_lines": false,
+  "chart_window_size": 7000,
+  "chart_font_size2": 6.0,
+  "chart_line_thickness": 2.5,
+  "average_values": 200,
+  "num_cols": 3,
+  "allow_scrollbar": false,
+  "voltageColor": {
+    "R": 0,
+    "G": 64,
+    "B": 128,
+    "A": 255,
+    "Name": ""
+  },
+  "currentColor": {
+    "R": 0,
+    "G": 255,
+    "B": 0,
+    "A": 255,
+    "Name": "Lime"
+  },
+  "saveInterval": 15
+}
